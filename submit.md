@@ -29,7 +29,7 @@ is that the paper fits the scope above. Submissions are welcome in both English 
 Submissions are read by the series editors (and, where relevant, a member of the
 [editorial board]({{ '/editorial-board/' | relative_url }})) for fit and basic quality. This
 is **not** a peer-reviewed venue — the goal is to circulate work-in-progress for feedback
-ahead of formal journal submission. Typical turnaround is _TBD_.
+ahead of formal journal submission. Typical turnaround is 1–2 weeks.
 
 ## How to submit
 
