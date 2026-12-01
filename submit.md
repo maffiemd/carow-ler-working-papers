@@ -15,7 +15,7 @@ workplace governance topics. Cross-cutting work connecting to CAROW's other rese
 
 Open to all industrial and employment relations scholars and students, not just those
 affiliated with CAROW, CIRHR, Cornell, or the University of Toronto — the only requirement
-is that the paper fits the scope above.
+is that the paper fits the scope above. Submissions are welcome in both English and French.
 
 ## Format
 
